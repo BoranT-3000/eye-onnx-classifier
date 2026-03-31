@@ -45,38 +45,6 @@ Istersen direkt Python dosyasi ile de calistirabilirsin:
 ```bash
 uv run python main.py assets/samples/1.jpeg
 ```
-
-## GitHub'a Yukleme
-
-Yeni bir repo actiktan sonra:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin https://github.com/KULLANICI_ADIN/eye-onnx-classifier.git
-git push -u origin main
-```
-
-Eger repo zaten acildiyse, sadece remote baglayip push atman yeterli:
-
-```bash
-git remote add origin https://github.com/KULLANICI_ADIN/eye-onnx-classifier.git
-git push -u origin main
-```
-
-## Git Is Akisi
-
-Yeni degisikliklerde:
-
-```bash
-git status
-git add .
-git commit -m "Update prediction flow"
-git push
-```
-
 ## Model Siniflari
 
 - Cataract
