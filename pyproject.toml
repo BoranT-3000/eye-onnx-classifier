@@ -1,0 +1,12 @@
+[project]
+name = "eye-onnx-test"
+version = "0.1.0"
+description = "ONNX Runtime ile goz hastaligi siniflandirma demo projesi"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.4.4",
+    "onnxruntime>=1.24.4",
+    "pillow>=12.1.1",
+    "torchvision>=0.26.0",
+]
